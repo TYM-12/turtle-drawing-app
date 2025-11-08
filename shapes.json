@@ -1,0 +1,19 @@
+[{
+                "shape": "square",
+                "colour": "red",
+                "size": 100,
+                "position": [0,0]},
+              {
+                "shape": "triangle",
+                "colour": "blue",
+                "size": 80,
+                "position": [-120,-50]},
+                {
+                "shape": "rectangle",
+                "colour": "green",
+                "size": [150, 50],
+                "position": [120,50]},
+                {"shape": "circle",
+                "colour": "orange",
+                "size": 100,
+                "position": [0,0]}]
